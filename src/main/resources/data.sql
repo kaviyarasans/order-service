@@ -1,0 +1,22 @@
+INSERT INTO ORDERS (id, product_name, quantity, price, total_amount, customer_name, customer_email, order_date, order_status, shipping_address, payment_method, payment_status)
+VALUES
+(1, 'Laptop', 1, 1200.50, 1200.50, 'John Doe', 'john.doe@example.com', '2025-10-01', 'PENDING', '123 Elm Street, NY, USA', 'Credit Card', 'PENDING'),
+(2, 'Smartphone', 2, 699.99, 1399.98, 'Jane Smith', 'jane.smith@example.com', '2025-10-02', 'SHIPPED', '456 Oak Avenue, CA, USA', 'PayPal', 'COMPLETED'),
+(3, 'Tablet', 1, 450.00, 450.00, 'Alice Johnson', 'alice.johnson@example.com', '2025-10-03', 'DELIVERED', '789 Pine Road, TX, USA', 'Debit Card', 'COMPLETED'),
+(4, 'Smartwatch', 3, 199.99, 599.97, 'Bob Brown', 'bob.brown@example.com', '2025-10-04', 'CANCELLED', '135 Maple Street, FL, USA', 'Credit Card', 'FAILED'),
+(5, 'Headphones', 1, 129.99, 129.99, 'Charlie Davis', 'charlie.davis@example.com', '2025-10-05', 'PENDING', '246 Birch Boulevard, WA, USA', 'Credit Card', 'PENDING'),
+(6, 'Gaming Console', 1, 499.99, 499.99, 'David Miller', 'david.miller@example.com', '2025-10-06', 'SHIPPED', '357 Cedar Lane, IL, USA', 'Debit Card', 'COMPLETED'),
+(7, 'Monitor', 2, 220.00, 440.00, 'Eva Wilson', 'eva.wilson@example.com', '2025-10-07', 'PENDING', '468 Redwood Drive, CO, USA', 'PayPal', 'PENDING'),
+(8, 'Mechanical Keyboard', 4, 45.99, 183.96, 'George Moore', 'george.moore@example.com', '2025-10-08', 'DELIVERED', '579 Willow Road, AZ, USA', 'Credit Card', 'COMPLETED'),
+(9, 'Mouse', 1, 19.99, 19.99, 'Hannah Taylor', 'hannah.taylor@example.com', '2025-10-09', 'PENDING', '680 Maple Avenue, OR, USA', 'Debit Card', 'PENDING'),
+(10, 'Laptop', 2, 1200.50, 2401.00, 'Isaac Lee', 'isaac.lee@example.com', '2025-10-10', 'SHIPPED', '791 Cedar Circle, MI, USA', 'Credit Card', 'COMPLETED'),
+(11, 'Smartphone', 3, 699.99, 2099.97, 'Jack Harris', 'jack.harris@example.com', '2025-10-11', 'CANCELLED', '802 Oak Drive, NV, USA', 'PayPal', 'FAILED'),
+(12, 'Tablet', 2, 450.00, 900.00, 'Karen Clark', 'karen.clark@example.com', '2025-10-12', 'DELIVERED', '913 Birch Road, NJ, USA', 'Debit Card', 'COMPLETED'),
+(13, 'Smartwatch', 1, 199.99, 199.99, 'Liam King', 'liam.king@example.com', '2025-10-13', 'PENDING', '124 Pine Lane, LA, USA', 'Credit Card', 'PENDING'),
+(14, 'Headphones', 3, 129.99, 389.97, 'Megan Scott', 'megan.scott@example.com', '2025-10-14', 'SHIPPED', '235 Elm Boulevard, VA, USA', 'PayPal', 'COMPLETED'),
+(15, 'Gaming Console', 1, 499.99, 499.99, 'Nathan Adams', 'nathan.adams@example.com', '2025-10-15', 'DELIVERED', '346 Cedar Road, MD, USA', 'Credit Card', 'COMPLETED'),
+(16, 'Monitor', 1, 220.00, 220.00, 'Olivia Martinez', 'olivia.martinez@example.com', '2025-10-16', 'PENDING', '457 Maple Street, CT, USA', 'Debit Card', 'PENDING'),
+(17, 'Keyboard', 5, 45.99, 229.95, 'Paul Rodriguez', 'paul.rodriguez@example.com', '2025-10-17', 'SHIPPED', '568 Oak Avenue, TN, USA', 'PayPal', 'COMPLETED'),
+(18, 'Mouse', 3, 19.99, 59.97, 'Quincy Lee', 'quincy.lee@example.com', '2025-10-18', 'CANCELLED', '679 Birch Circle, KY, USA', 'Credit Card', 'FAILED'),
+(19, 'Laptop', 1, 1200.50, 1200.50, 'Rachel Perez', 'rachel.perez@example.com', '2025-10-19', 'DELIVERED', '780 Redwood Lane, IN, USA', 'Debit Card', 'COMPLETED'),
+(20, 'Smartphone', 2, 699.99, 1399.98, 'Steven Cooper', 'steven.cooper@example.com', '2025-10-20', 'PENDING', '891 Cedar Avenue, OH, USA', 'Credit Card', 'PENDING');
